@@ -66,16 +66,6 @@ I design and automate quality at scale. My work sits where **test automation**, 
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | What it does |
-| :-- | :-- |
-| 🤖 [**qa-agent**](https://github.com/ArafaTaher1/qa-agent) | Agentic AI assistant for automating QA workflows |
-| 📊 **Performance Reporting Pipeline** | Python pipeline turning JMeter/InfluxDB results into Grafana dashboards and reports |
-| 🧱 **Training projects** | Hands-on automation practice repos, coming soon |
-
----
-
 ## 🎓 Learning & Research
 
 - Agentic AI frameworks applied to software testing
